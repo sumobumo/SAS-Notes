@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_data_step_derive",
+  "source_file": "03 SAS.sas",
+  "source_blob_sha": "1c3392aef843c9a8b8096ae5e2b5c2216fbd98a2",
+  "source_commit": "84587304d189a92c3f355bf73161856afb32009f",
+  "notes": "DATA step WHERE/DROP/KEEP, derived columns, string functions, IF/ELSE and multi-output DO blocks; libname mylib replaced by WORK, the Retail date block is not included."
+}

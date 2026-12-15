@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_formats_sort_dedupe",
+  "source_file": "02 SAS.sas",
+  "source_blob_sha": "eff8afa3d583e269886ef48715ba81082903a8a4",
+  "source_commit": "84587304d189a92c3f355bf73161856afb32009f",
+  "notes": "PRINT formats and PROC SORT with NODUPRECS/NODUPKEY/DUPOUT; the Burrows block is not included."
+}

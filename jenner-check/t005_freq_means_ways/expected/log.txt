@@ -1,0 +1,274 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc freq data = Sashelp.heart;
+5          	tables Chol_Status;
+6          run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+7
+8
+9          proc freq data = Sashelp.heart;
+10         	tables Chol_Status Sex;
+11         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12
+13
+14         proc freq data = Sashelp.heart order = freq;	*Notice for Chol_Status, Code block before sorted based in name values (Borderline->Desirable->High). This statement sorts based on frequency counts (Borderline->High->Desirable);
+15         	tables Chol_Status Sex;
+16         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18
+19
+20         proc freq data = Sashelp.heart order = freq nlevels; *nlevels adds a table showing how many levels are in each variables we are printing. Null / Missing values are also considered as 1 level;
+21         	tables Chol_Status Sex;
+22         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24
+25         proc freq data = Sashelp.heart order = freq nlevels;
+26         	tables Chol_Status Sex / nocum;						*NOCUM removes cummulative frequency columns;
+27         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29
+30
+31         proc freq data = Sashelp.Air order = freq nlevels;
+32         	tables Date / nocum;						*Horrible results right? ;
+33         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35
+36         proc freq data = Sashelp.Air order = freq nlevels;
+37         	tables Date / nocum;
+38         	format Date monname.;						*Formats data values to be represented by month names and then groups the data based on month. Don't forget . after monname, otherwise month is changed to some numbers;
+39         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+40
+41
+42
+43         ODS GRAPHICS ON;
+NOTE: ODS Graphics is ON (format=SVG).
+44         proc freq data = Sashelp.Air order = freq nlevels;
+45         	tables Date / nocum plots=freqplot;
+46         	format Date monname.;
+47         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+48         ODS GRAPHICS OFF; *turn off graphics;
+NOTE: ODS Graphics is OFF.
+49
+50
+51         ODS GRAPHICS ON;	*once on, will be on for SAS session;
+NOTE: ODS Graphics is ON (format=SVG).
+52         ods noproctitle;
+53         proc freq data = Sashelp.Air order = freq nlevels;
+54         	tables Date / nocum plots=freqplot(orient = horizontal scale=percent);
+55         	format Date monname.;
+56         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+57         ods proctitle;
+58
+59
+60         proc freq data=Sashelp.Heart;
+61         	tables BP_Status * Chol_Status;
+62         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64
+65         /*
+66         Cross tabs
+67
+68         PROC  FREQ DATA = input_table
+69         	TABLES col_name * col_name / options;
+70         RUN;
+71
+72
+73         PROC FREQ statement options:
+74         	NOPRINT
+75         TABLES statement options:
+76         	NOROW, NOCOL, NOPERCENT
+77         	CROSSLIST, LIST
+78         	OUT = output-table
+79
+80         */
+81
+82         proc freq data=Sashelp.Heart;
+83         	tables BP_Status * Chol_Status / NOROW NOCOL NOPERCENT;		*Removed row, col and percentage counts;
+84         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86
+87         proc freq data=Sashelp.Heart;
+88         	tables BP_Status * Chol_Status / CROSSLIST;		*Row by row cross tab;
+89         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91
+92         proc freq data=Sashelp.Heart;
+93         	tables BP_Status * Chol_Status / LIST;				*Everything in one line at a time;
+94         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95
+96
+97         proc freq data=Sashelp.Heart;
+98         	tables BP_Status * Chol_Status / OUT = work.counts;	*To save the crosstabs generated as dataset;
+99         run;
+NOTE: The data set WORK.COUNTS has 5 observations and 4 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100
+101        proc freq data=Sashelp.Heart noprint;	*To supress printing resilts in ResultViewer;
+102        	tables BP_Status * Chol_Status / OUT = work.counts;
+103        run;
+NOTE: The data set WORK.COUNTS has 5 observations and 4 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104
+105
+106
+107        /*
+108        PROC MEANS DATA = input-table <Statistics-list>;
+109        	VAR col-names;
+110        	CLASS col-names;	*variables to group the data by;
+111        	WAYS n;				*When more than 1 CLASS columns defined, we can use WAYS to control combination of values of the class columns;
+112        RUN;
+113
+114        */
+115
+116
+117        PROC MEANS data = Sashelp.Heart;
+118        	var Height;
+119        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120
+121        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;		*We can specify what statistics to calculate manually. msxdec = 0 will round numbers to whole number. 1 = round to tenth place;
+122        	var Height;
+123        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124
+125
+126        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;
+127        	var Height;
+128        	CLASS Chol_Status;	*group data by Chol_Status and find means for each category;
+129        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131
+132        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;
+133        	var Height;
+134        	CLASS Chol_Status Weight_Status;	*group data by Chol_Status then by Weight_Status and find means for each category;
+135        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136
+137
+138        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;
+139        	var Height;
+140        	CLASS Chol_Status Weight_Status;	*group data by Chol_Status and find means for each category. Next group data by Weight_Status and find means for each category.;
+141        	WAYS 1;
+142        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+143
+144        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;
+145        	var Height;
+146        	CLASS Chol_Status Weight_Status;
+147        	WAYS 0 1 2;			*0: calculate mean for all data, 1 : group data by column and calculate mean each columns separately, 2: group data by col1 then col2 then find means;
+148        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+149
+150
+151        PROC MEANS data = Sashelp.Heart mean median min max maxdec = 0;
+152        	var Height;
+153        	CLASS Chol_Status Weight_Status;
+154        	WAYS 1;
+155        	OUTPUT out= work.Heart_Stats mean = AverageCholestrol;
+156        run;
+NOTE: The data set WORK.HEART_STATS has 5 observations and 5 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+157
