@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_where_filters_macro_vars",
+  "source_file": "02 SAS.sas",
+  "source_blob_sha": "eff8afa3d583e269886ef48715ba81082903a8a4",
+  "source_commit": "84587304d189a92c3f355bf73161856afb32009f",
+  "notes": "WHERE filters (BETWEEN, LIKE, IN) and %LET macro variables on Sashelp.Cars; the Citiday date-filter block is not included."
+}

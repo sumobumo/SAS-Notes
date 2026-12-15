@@ -1,0 +1,169 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          /* Filtering data */
+6
+7          /*
+8          operators:
+9          	= or EQ
+10         	< or LT
+11         	<= or LE
+12         	> or GT
+13         	>= or GE
+14         	^= or ~= or NE
+15         	AND
+16         	OR
+17         	LIKE ( ... )
+18         	IN ( ... )
+19         	NOT IN ( ... )
+20         	BETWEEN xx AND yy.   (It is inclusive)
+21         	IS MISSING
+22         	IS NOT MISSING
+23         	IS NULL
+24
+25         comapring date:
+26         	- "ddmmmyyy"d  : Example "01Jan2021"d
+27         */
+28
+29         proc print data=Sashelp.Class;
+30         	WHERE Age > 13;
+31         run;
+
+NOTE: There were 8 observations read from the data set SASHELP.CLASS.
+      WHERE Age>13;
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33
+34         proc print data=Sashelp.Class;
+35         	WHERE Age BETWEEN 11 AND 15 ;
+36         run;
+
+NOTE: There were 18 observations read from the data set SASHELP.CLASS.
+      WHERE (Age>=11 and Age<=15);
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         proc print data=Sashelp.Class;
+39         	WHERE 11 < Age < 15;
+40         run;
+
+NOTE: There were 12 observations read from the data set SASHELP.CLASS.
+      WHERE (Age>11 and Age<15);
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42
+43         proc print data=Sashelp.Class;
+44         	WHERE Name LIKE  "J%";		* % match any number of character;
+45         run;
+
+NOTE: There were 1 observations read from the data set SASHELP.CLASS.
+      WHERE Name like 'J%';
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46
+47         proc print data=Sashelp.Class;
+48         	WHERE Name LIKE  "Ja___";		* _ match any single character;
+49         run;
+NOTE: No observations were selected from data set SASHELP.CLASS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51         proc print data=Sashelp.Class;
+52         	WHERE Name LIKE  "Ja__";		* _ match any single character;
+53         run;
+NOTE: No observations were selected from data set SASHELP.CLASS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55
+56         proc print data=Sashelp.Class;
+57         	WHERE Name IN ("Janet", "Henry");
+58         run;
+NOTE: No observations were selected from data set SASHELP.CLASS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+59
+60
+61
+62
+63         /* MACROS */
+64         /*
+65         	- Macros begin with % symbol.
+66         	- %LET is like variable declaration. Note: String values are not enclosed in "".
+67         			%LET carMake = Acura;
+68         	- *Use "&<variable_name>", enclosed in "", to access this variable in proc step
+69         */
+70
+71         %LET carMake = Acura;
+72
+73         proc print data=Sashelp.cars;
+74         	WHERE Make = "&carMake";	*use of macro variable;
+75         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+NOTE: No observations were selected from data set SASHELP.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+76
+77
+78
+79
+80         %LET carMake = Volvo;	* Only need to change this value and same proc print can be used.;
+81
+82         proc print data=Sashelp.cars;
+83         	WHERE Make = "&carMake";
+84         run;
+NOTE: No observations were selected from data set SASHELP.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86
+87
+88
+89         %LET carMake = Volvo;
+90         %LET carType = SUV;
+91         %LET carmsrp = 40000;
+92
+93         proc print data=Sashelp.cars;
+94         	WHERE Make = "&carMake" AND Type = "&carType" AND MSRP > &carmsrp;
+95         run;
+NOTE: No observations were selected from data set SASHELP.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96
+97
+98
+99

@@ -1,0 +1,570 @@
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Borderline            9       18.00             9        18.00
+                            Desirable            24       48.00            33        66.00
+                            High                 17       34.00            50       100.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Borderline            9       18.00             9        18.00
+                            Desirable            24       48.00            33        66.00
+                            High                 17       34.00            50       100.00
+
+                                                                 Cumulative    Cumulative
+                              Sex       Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Female          18       36.00            18        36.00
+                              Male            32       64.00            50       100.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Desirable            24       48.00            24        48.00
+                            High                 17       34.00            41        82.00
+                            Borderline            9       18.00            50       100.00
+
+                                                                 Cumulative    Cumulative
+                              Sex       Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Male            32       64.00            32        64.00
+                              Female          18       36.00            50       100.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     4
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Cholesterol status            3
+Sex                           2
+
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Desirable            24       48.00            24        48.00
+                            High                 17       34.00            41        82.00
+                            Borderline            9       18.00            50       100.00
+
+                                                                 Cumulative    Cumulative
+                              Sex       Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Male            32       64.00            32        64.00
+                              Female          18       36.00            50       100.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     5
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Cholesterol status            3
+Sex                           2
+
+
+                                                   Cholesterol status
+
+                                          Chol_Status    Frequency     Percent
+                                          ------------------------------------
+                                          Desirable            24       48.00
+                                          High                 17       34.00
+                                          Borderline            9       18.00
+
+                                            Sex       Frequency     Percent
+                                            -------------------------------
+                                            Male            32       64.00
+                                            Female          18       36.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     6
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Date                        100
+
+
+                                                          Date
+
+                                           DATE         Frequency     Percent
+                                           ----------------------------------
+                                           01APR1949           1        1.00
+                                           01APR1950           1        1.00
+                                           01APR1951           1        1.00
+                                           01APR1952           1        1.00
+                                           01APR1953           1        1.00
+                                           01APR1954           1        1.00
+                                           01APR1955           1        1.00
+                                           01APR1956           1        1.00
+                                           01APR1957           1        1.00
+                                           01AUG1949           1        1.00
+                                           01AUG1950           1        1.00
+                                           01AUG1951           1        1.00
+                                           01AUG1952           1        1.00
+                                           01AUG1953           1        1.00
+                                           01AUG1954           1        1.00
+                                           01AUG1955           1        1.00
+                                           01AUG1956           1        1.00
+                                           01DEC1949           1        1.00
+                                           01DEC1950           1        1.00
+                                           01DEC1951           1        1.00
+                                           01DEC1952           1        1.00
+                                           01DEC1953           1        1.00
+                                           01DEC1954           1        1.00
+                                           01DEC1955           1        1.00
+                                           01DEC1956           1        1.00
+                                           01FEB1949           1        1.00
+                                           01FEB1950           1        1.00
+                                           01FEB1951           1        1.00
+                                           01FEB1952           1        1.00
+                                           01FEB1953           1        1.00
+                                           01FEB1954           1        1.00
+                                           01FEB1955           1        1.00
+                                           01FEB1956           1        1.00
+                                           01FEB1957           1        1.00
+                                           01JAN1949           1        1.00
+                                           01JAN1950           1        1.00
+                                           01JAN1951           1        1.00
+                                           01JAN1952           1        1.00
+                                           01JAN1953           1        1.00
+                                           01JAN1954           1        1.00
+                                           01JAN1955           1        1.00
+                                           01JAN1956           1        1.00
+                                           01JAN1957           1        1.00
+                                           01JUL1949           1        1.00
+                                           01JUL1950           1        1.00
+                                           01JUL1951           1        1.00
+                                           01JUL1952           1        1.00
+                                           01JUL1953           1        1.00
+                                           01JUL1954           1        1.00
+                                           01JUL1955           1        1.00
+                                           01JUL1956           1        1.00
+                                           01JUN1949           1        1.00
+                                           01JUN1950           1        1.00
+                                           01JUN1951           1        1.00
+                                           01JUN1952           1        1.00
+                                           01JUN1953           1        1.00
+                                           01JUN1954           1        1.00
+                                           01JUN1955           1        1.00
+                                           01JUN1956           1        1.00
+                                           01MAR1949           1        1.00
+                                           01MAR1950           1        1.00
+                                           01MAR1951           1        1.00
+                                           01MAR1952           1        1.00
+                                           01MAR1953           1        1.00
+                                           01MAR1954           1        1.00
+                                           01MAR1955           1        1.00
+                                           01MAR1956           1        1.00
+                                           01MAR1957           1        1.00
+                                           01MAY1949           1        1.00
+                                           01MAY1950           1        1.00
+                                           01MAY1951           1        1.00
+                                           01MAY1952           1        1.00
+                                           01MAY1953           1        1.00
+                                           01MAY1954           1        1.00
+                                           01MAY1955           1        1.00
+                                           01MAY1956           1        1.00
+                                           01NOV1949           1        1.00
+                                           01NOV1950           1        1.00
+                                           01NOV1951           1        1.00
+                                           01NOV1952           1        1.00
+                                           01NOV1953           1        1.00
+                                           01NOV1954           1        1.00
+                                           01NOV1955           1        1.00
+                                           01NOV1956           1        1.00
+                                           01OCT1949           1        1.00
+                                           01OCT1950           1        1.00
+                                           01OCT1951           1        1.00
+                                           01OCT1952           1        1.00
+                                           01OCT1953           1        1.00
+                                           01OCT1954           1        1.00
+                                           01OCT1955           1        1.00
+                                           01OCT1956           1        1.00
+                                           01SEP1949           1        1.00
+                                           01SEP1950           1        1.00
+                                           01SEP1951           1        1.00
+                                           01SEP1952           1        1.00
+                                           01SEP1953           1        1.00
+                                           01SEP1954           1        1.00
+                                           01SEP1955           1        1.00
+                                           01SEP1956           1        1.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     7
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Date                         12
+
+
+                                                          Date
+
+                                           DATE         Frequency     Percent
+                                           ----------------------------------
+                                           April               9        9.00
+                                           February            9        9.00
+                                           January             9        9.00
+                                           March               9        9.00
+                                           August              8        8.00
+                                           December            8        8.00
+                                           July                8        8.00
+                                           June                8        8.00
+                                           May                 8        8.00
+                                           November            8        8.00
+                                           October             8        8.00
+                                           September           8        8.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     8
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Date                         12
+
+
+                                                          Date
+
+                                           DATE         Frequency     Percent
+                                           ----------------------------------
+                                           April               9        9.00
+                                           February            9        9.00
+                                           January             9        9.00
+                                           March               9        9.00
+                                           August              8        8.00
+                                           December            8        8.00
+                                           July                8        8.00
+                                           June                8        8.00
+                                           May                 8        8.00
+                                           November            8        8.00
+                                           October             8        8.00
+                                           September           8        8.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026     9
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Date                         12
+
+
+                                                          Date
+
+                                           DATE         Frequency     Percent
+                                           ----------------------------------
+                                           April               9        9.00
+                                           February            9        9.00
+                                           January             9        9.00
+                                           March               9        9.00
+                                           August              8        8.00
+                                           December            8        8.00
+                                           July                8        8.00
+                                           June                8        8.00
+                                           May                 8        8.00
+                                           November            8        8.00
+                                           October             8        8.00
+                                           September           8        8.00
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    10
+
+                                                   The FREQ Procedure
+
+                                           Table of BP_Status by Chol_Status
+
+                                      BP_Status(Blood pressure status)
+                                                Chol_Status(Cholesterol status)
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Borderli|Desirabl|High    |  Total
+                                               |ne      |e       |        |
+                                      ---------+--------+--------+--------+
+                                      High     |      4 |      0 |     16 |     20
+                                               |   8.00 |   0.00 |  32.00 |  40.00
+                                               |  20.00 |   0.00 |  80.00 |
+                                               |  44.44 |   0.00 |  94.12 |
+                                      ---------+--------+--------+--------+
+                                      Normal   |      5 |     24 |      1 |     30
+                                               |  10.00 |  48.00 |   2.00 |  60.00
+                                               |  16.67 |  80.00 |   3.33 |
+                                               |  55.56 | 100.00 |   5.88 |
+                                      ---------+--------+--------+--------+
+                                      Total           9       24       17       50
+                                                  18.00    48.00    34.00   100.00
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    11
+
+                                                   The FREQ Procedure
+
+                                           Table of BP_Status by Chol_Status
+
+                                      BP_Status(Blood pressure status)
+                                                Chol_Status(Cholesterol status)
+
+                                      Frequency|Borderli|Desirabl|High    |  Total
+                                               |ne      |e       |        |
+                                      ---------+--------+--------+--------+
+                                      High     |      4 |      0 |     16 |     20
+                                      ---------+--------+--------+--------+
+                                      Normal   |      5 |     24 |      1 |     30
+                                      ---------+--------+--------+--------+
+                                      Total           9       24       17       50
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    12
+
+                                                   The FREQ Procedure
+
+                                           Table of BP_Status by Chol_Status
+
+                                                                                          Row     Column
+               Blood pressure status    Cholesterol status    Frequency    Percent    Percent    Percent
+               ---------------------------------------------------------------------------------------
+               High                     Borderline                    4      8.00      20.00      44.44
+               High                     Desirable                     0      0.00       0.00       0.00
+               High                     High                         16     32.00      80.00      94.12
+               High                     Total                        20     40.00     100.00
+               Normal                   Borderline                    5     10.00      16.67      55.56
+               Normal                   Desirable                    24     48.00      80.00     100.00
+               Normal                   High                          1      2.00       3.33       5.88
+               Normal                   Total                        30     60.00     100.00
+               Total                    Borderline                    9     18.00                100.00
+               Total                    Desirable                    24     48.00                100.00
+               Total                    High                         17     34.00                100.00
+               Total                    Total                        50    100.00
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    13
+
+                                                   The FREQ Procedure
+
+            Blood pressure status    Cholesterol status    Frequency    Percent    Cumulative    Cumulative
+                                                                                    Frequency       Percent
+            -----------------------------------------------------------------------------------------------
+            High                     Borderline                    4      8.00             4         8.00
+            High                     High                         16     32.00            20        40.00
+            Normal                   Borderline                    5     10.00            25        50.00
+            Normal                   Desirable                    24     48.00            49        98.00
+            Normal                   High                          1      2.00            50       100.00
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    14
+
+                                                   The FREQ Procedure
+
+                                           Table of BP_Status by Chol_Status
+
+                                      BP_Status(Blood pressure status)
+                                                Chol_Status(Cholesterol status)
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Borderli|Desirabl|High    |  Total
+                                               |ne      |e       |        |
+                                      ---------+--------+--------+--------+
+                                      High     |      4 |      0 |     16 |     20
+                                               |   8.00 |   0.00 |  32.00 |  40.00
+                                               |  20.00 |   0.00 |  80.00 |
+                                               |  44.44 |   0.00 |  94.12 |
+                                      ---------+--------+--------+--------+
+                                      Normal   |      5 |     24 |      1 |     30
+                                               |  10.00 |  48.00 |   2.00 |  60.00
+                                               |  16.67 |  80.00 |   3.33 |
+                                               |  55.56 | 100.00 |   5.88 |
+                                      ---------+--------+--------+--------+
+                                      Total           9       24       17       50
+                                                  18.00    48.00    34.00   100.00
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    15
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : Height Height (inches)
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           50      67.4400000       3.7710498      61.0000000      74.0000000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    16
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : Height Height (inches)
+
+                                      Mean          Median         Minimum         Maximum
+                              ------------------------------------------------------------
+                                        67              68              61              74
+                              ------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    17
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height (inches)
+
+                                       N
+               Cholesterol status    Obs            Mean          Median         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Borderline              9              66              66              61              72
+
+               Desirable              24              68              70              63              74
+
+               High                   17              67              68              61              70
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    18
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height (inches)
+
+                                                N
+       Cholesterol status    Weight status    Obs            Mean          Median         Minimum         Maximum
+       ----------------------------------------------------------------------------------------------------------
+       Borderline            Normal             5              69              70              66              72
+
+                             Overweight         4              62              62              61              64
+
+       Desirable             Normal            21              68              66              63              74
+
+                             Overweight         3              73              73              72              74
+
+       High                  Normal             1              67              67              67              67
+
+                             Overweight        16              67              68              61              70
+       ----------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    19
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height (inches)
+
+                                     N
+                  Weight status    Obs            Mean          Median         Minimum         Maximum
+                  ------------------------------------------------------------------------------------
+                  Normal            27              68              67              63              74
+
+                  Overweight        23              67              68              61              74
+                  ------------------------------------------------------------------------------------
+
+
+                                      Analysis Variable : Height Height (inches)
+
+                                       N
+               Cholesterol status    Obs            Mean          Median         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Borderline              9              66              66              61              72
+
+               Desirable              24              68              70              63              74
+
+               High                   17              67              68              61              70
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    20
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height (inches)
+
+                            N
+                          Obs            Mean          Median         Minimum         Maximum
+                          -------------------------------------------------------------------
+                           50              67              68              61              74
+                          -------------------------------------------------------------------
+
+
+                                      Analysis Variable : Height Height (inches)
+
+                                     N
+                  Weight status    Obs            Mean          Median         Minimum         Maximum
+                  ------------------------------------------------------------------------------------
+                  Normal            27              68              67              63              74
+
+                  Overweight        23              67              68              61              74
+                  ------------------------------------------------------------------------------------
+
+
+                                      Analysis Variable : Height Height (inches)
+
+                                       N
+               Cholesterol status    Obs            Mean          Median         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Borderline              9              66              66              61              72
+
+               Desirable              24              68              70              63              74
+
+               High                   17              67              68              61              70
+               -----------------------------------------------------------------------------------------
+
+
+                                      Analysis Variable : Height Height (inches)
+
+                                                N
+       Cholesterol status    Weight status    Obs            Mean          Median         Minimum         Maximum
+       ----------------------------------------------------------------------------------------------------------
+       Borderline            Normal             5              69              70              66              72
+
+                             Overweight         4              62              62              61              64
+
+       Desirable             Normal            21              68              66              63              74
+
+                             Overweight         3              73              73              72              74
+
+       High                  Normal             1              67              67              67              67
+
+                             Overweight        16              67              68              61              70
+       ----------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              05:37 Tuesday, December 15, 2026    21
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : Height Height (inches)
+
+                                     N
+                  Weight status    Obs            Mean          Median         Minimum         Maximum
+                  ------------------------------------------------------------------------------------
+                  Normal            27              68              67              63              74
+
+                  Overweight        23              67              68              61              74
+                  ------------------------------------------------------------------------------------
+
+
+                                      Analysis Variable : Height Height (inches)
+
+                                       N
+               Cholesterol status    Obs            Mean          Median         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Borderline              9              66              66              61              72
+
+               Desirable              24              68              70              63              74
+
+               High                   17              67              68              61              70
+               -----------------------------------------------------------------------------------------
+

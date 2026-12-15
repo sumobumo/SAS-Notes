@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_freq_means_ways",
+  "source_file": "04 SAS.sas",
+  "source_blob_sha": "e8ce30a9e0d7b2c0a1fbdd41d8bf2c6bb1347dab",
+  "source_commit": "84587304d189a92c3f355bf73161856afb32009f",
+  "notes": "PROC FREQ (ORDER, NLEVELS, NOCUM, crosstab options, OUT=) and PROC MEANS (CLASS, WAYS, OUTPUT) from the Analyzing and Reporting notes; mylib replaced by WORK."
+}

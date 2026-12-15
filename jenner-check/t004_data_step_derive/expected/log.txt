@@ -1,0 +1,213 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*
+5          Manipulating / Transforming data
+6
+7          Source: SAS� 9.4 Cert Prep: Part 04 Preparing Data
+8          More detail: Look for SAS Programming 2 course.
+9
+10         Manipulaitng data is mosty Date step. So SAS statements will being DATA keyword.
+11
+12         Data step consists of 2 phases: Compilation and Execution.
+13
+14         Compilation: SAS checks for syntax errors; if no errors it looks for columns, data type to be created for  new dataset.
+15
+16         Execution: Read data => Perform data manipulation, calculations etc and write to new dataset. (happens row by row basis)
+17
+18         */
+19
+20
+21         data work.Class;
+22         	set Sashelp.class;
+23         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.CLASS has 19 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+24
+25         data work.ClassFemale;
+26         	set Sashelp.class;
+27         	Where Sex = "F";		/*Use Where to specify condition to filter data*/
+28         run;
+
+NOTE: There were 9 observations read from the data set SASHELP.CLASS.
+      WHERE Sex='F';
+NOTE: The data set WORK.CLASSFEMALE has 9 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+29
+30         data work.ClassMale;
+31         	set Sashelp.class;
+32         	Where Sex = "M";
+33         run;
+
+NOTE: There were 10 observations read from the data set SASHELP.CLASS.
+      WHERE Sex='M';
+NOTE: The data set WORK.CLASSMALE has 10 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+34
+35         data work.ClassFemale;
+36         	set Sashelp.class;
+37         	Where Sex = "F";
+38         	Drop Height Weight;		/*Use drop to remove columns*/
+39         run;
+
+NOTE: There were 9 observations read from the data set SASHELP.CLASS.
+      WHERE Sex='F';
+NOTE: The data set WORK.CLASSFEMALE has 9 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+40
+41         data work.ClassFemale;
+42         	set Sashelp.class;
+43         	Where Sex = "F";
+44         	Keep Name Age;			/*Use keep to keep only selected columns*/
+45         run;
+
+NOTE: There were 9 observations read from the data set SASHELP.CLASS.
+      WHERE Sex='F';
+NOTE: The data set WORK.CLASSFEMALE has 9 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+46
+47
+48         /*Deriving new columns, using static values, existing columns, SAS builtin functions*/
+49         data work.ClassNew;
+50         	set Sashelp.class;
+51         	L_Name = "Blah";		*new column with all static value i.e. "Blah";
+52         	Height_cm = Height*2.54;
+53         	Weight_kg = Weight/2.2;
+54         	format Height_cm 6.2 Weight_kg 4.1;	*Height_cm : 2 decimal places | Weight_kg: 1 decimal place;
+55         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.CLASSNEW has 19 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+56
+57         data work.ClassNew1;
+58         	set Sashelp.class;
+59         	F_Name = upcase(Name);	*Converts to uppercase;
+60         	L_Name = upcase("Blah");
+61         	Full_Name1 = cats(F_Name, L_Name); *Strips beginning and ending white spaces from values and combines them together. Notice no space between first and last name;
+62         	Full_Name2 = catx(" ", F_Name, L_Name); *first argument, which is " ", is used to concat columns. Notice space between first and last name;
+63         	Full_Name3 = propcase(Full_Name2);	*Converts to proper case automatically;
+64         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.CLASSNEW1 has 19 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+65
+66         /*
+67         upper() is a function. more about SAS functions
+68
+69         substr( var_name, start_index, end_index)
+70
+71         */
+72
+73         *TO-DO: PUT MORE EXAMPLES OF DIFFERENT FUNCTIONS LATER;
+74
+75
+76         /*
+77         SAS Dates:
+78
+79         SAS DATE RAW FORM EXAMPLE: 21056. It actually represents # of days from January 1st, 1960.
+80
+81         */
+82
+83
+84
+85
+86
+87         /*
+88         conditional if - else if - else
+89
+90         */
+91
+92         DATA work.Cars;
+93         	SET Sashelp.Cars;
+94         	LENGTH Cost $ 10;	*this is the way to specify length of characters to display. LENGTH col_name $ <length>. Other by default the length will be length of whatever value that is assigned first for first entry. i.e. if "Low" was first value to be evaluated from if conditions then length of Cost column will be 3.;
+95         	IF MSRP > 50000 THEN Cost = "High";	*Need to specify length of variable before any assignment operator happens.;
+96         	ELSE IF MSRP > 30000 THEN Cost = "Medium";
+97         	ELSE Cost = "Low";
+98         	keep Make Model Type Origin MSRP Cost;
+99         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS has 100 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+100
+101
+102        /*
+103        When executing multiple statements inside if else statements.
+104
+105        IF ... THEN DO;
+106        	...
+107        	...
+108        	...
+109        END;
+110        ELSE IF ... THEN DO;
+111        	...
+112        	...
+113        	...
+114        END;
+115        ELSE DO;
+116        	...
+117        	...
+118        	...
+119        END:
+120        */
+121        DATA work.CarsLuxury work.CarsCheap;	*Creates 2 datasets: Cheap cars and Luxury cars;
+122        	SET Sashelp.Cars;
+123        	LENGTH Style $ 10;
+124        	IF MSRP > 50000 THEN DO;
+125        		Style= "Luxury";
+126        		output work.CarsLuxury;	*Specifying which dataset to put these values to;
+127        	END;
+128        	ELSE DO;
+129        		Style = "Cheap";
+130        		output work.CarsCheap;
+131        	END;
+132        	keep Make Model Type Origin MSRP Style;
+133        run;
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARSLUXURY has 2 observations and 6 variables.
+NOTE: The data set WORK.CARSCHEAP has 98 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+134
